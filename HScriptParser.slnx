@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="HScriptParser/HScriptParser.csproj" />
+  <Project Path="HScriptTest/FunkinObfuscate.csproj" Id="619dbd93-a462-429f-b1f3-6e164cb83a8c" />
+</Solution>
